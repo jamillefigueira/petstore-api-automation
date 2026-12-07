@@ -1,0 +1,17 @@
+{
+  "id": 29385528,
+  "category": {
+    "id": 312,
+    "name": "cat"
+  },
+  "name": "Crookshanks",
+  "photoUrls": [
+],
+  "tags": [
+    {
+      "id": 1,
+      "name": "vaccinated"
+    }
+  ],
+  "status": "available"
+}
